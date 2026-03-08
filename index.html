@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ink and Fold Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+background:#FFF9F2;
+font-family:Quicksand;
+color:#333;
+}
+
+h1,h2,h3{
+font-family:Merriweather;
+}
+
+header{
+background:#F6EFE8;
+padding:80px 20px;
+text-align:center;
+}
+
+nav{
+text-align:center;
+background:#F6EFE8;
+padding:15px;
+}
+
+.btn{
+display:inline-block;
+margin:6px;
+padding:12px 24px;
+background:#7B5E57;
+color:white;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+
+.section{
+padding:60px 40px;
+max-width:1100px;
+margin:auto;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.product{
+background:white;
+padding:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product img{
+width:100%;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.faq-item{
+background:white;
+padding:20px;
+margin-bottom:15px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.order-box{
+background:white;
+padding:35px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+max-width:700px;
+margin:auto;
+}
+
+input,textarea,select{
+width:100%;
+padding:10px;
+margin-bottom:14px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#7B5E57;
+color:white;
+border:none;
+padding:12px;
+border-radius:10px;
+width:100%;
+font-size:16px;
+cursor:pointer;
+}
+
+.notice{
+background:#fff3cd;
+padding:12px;
+border-radius:8px;
+margin-bottom:20px;
+}
+
+#paypal{
+display:none;
+text-align:center;
+margin-top:25px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#F6EFE8;
+margin-top:40px;
+}
+
+</style>
+
+<script>
+
+function showPaypal(){
+document.getElementById("paypal").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Ink and Fold Studio</h1>
+
+<p>Handmade cards, drawn with love.</p>
+
+</header>
+
+<nav>
+
+<a href="#cards" class="btn">Cards</a>
+<a href="#gallery" class="btn">Gallery</a>
+<a href="#faq" class="btn">FAQ</a>
+<a href="#order" class="btn">Order</a>
+
+</nav>
+
+<section id="cards" class="section">
+
+<h2>Our Cards</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="card1.jpg">
+<h3>Ready-Made Card</h3>
+<p>£2.50 + postage</p>
+<a href="#order" class="btn">Buy Now</a>
+</div>
+
+<div class="product">
+<img src="card2.jpg">
+<h3>Personalised Text Card</h3>
+<p>3–4 personalised words</p>
+<p>£3 + postage</p>
+<a href="#order" class="btn">Buy Now</a>
+</div>
+
+<div class="product">
+<img src="card3.jpg">
+<h3>Personalised Drawing Card</h3>
+<p>3–5 words + drawing</p>
+<p>£4 + postage</p>
+<a href="#order" class="btn">Buy Now</a>
+</div>
+
+<div class="product">
+<img src="card4.jpg">
+<h3>Premium Bundle</h3>
+<p>Multiple personalised cards</p>
+<p>£15</p>
+<a href="#order" class="btn">Buy Now</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="section">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/600/400?random=1">
+<img src="https://picsum.photos/600/400?random=2">
+<img src="https://picsum.photos/600/400?random=3">
+
+</div>
+
+</section>
+
+<section id="faq" class="section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3>When should I order?</h3>
+<p>Please order at least <b>two weeks in advance</b>. Premium bundle orders require <b>one month’s notice</b>.</p>
+</div>
+
+<div class="faq-item">
+<h3>How will the card be delivered?</h3>
+<p>Your card will be posted using standard post.</p>
+</div>
+
+<div class="faq-item">
+<h3>How long does delivery take?</h3>
+<p>Delivery within the UK normally takes <b>1–5 days</b>.</p>
+</div>
+
+<div class="faq-item">
+<h3>Do you ship internationally?</h3>
+<p>No, international orders are not currently accepted.</p>
+</div>
+
+<div class="faq-item">
+<h3>Are the cards handmade?</h3>
+<p>Yes. Every card is individually hand drawn.</p>
+</div>
+
+<div class="faq-item">
+<h3>How does ordering work?</h3>
+<p>Fill in the order form, send the email that opens, then complete payment through PayPal.</p>
+</div>
+
+</section>
+
+<section id="order" class="section">
+
+<div class="order-box">
+
+<h2>Order Your Card</h2>
+
+<p><strong>Step 1:</strong> Fill in the form and click <b>Send Order Email</b>.</p>
+
+<div class="notice">
+
+⚠️ Please make sure you press <b>send</b> in your email app.  
+If the email isn't sent, I won't receive your order and may not be able to create your card in time.
+
+</div>
+
+<form
+action="mailto:25mwilson@saintcecilias.london"
+method="post"
+enctype="text/plain"
+onsubmit="showPaypal()"
+>
+
+<input name="Name" placeholder="Your Name" required>
+
+<input type="email" name="Email" placeholder="Your Email" required>
+
+<select name="Card Type">
+
+<option>Ready Made (£2.50)</option>
+<option>Text Personalised (£3)</option>
+<option>Drawing Personalised (£4)</option>
+<option>Premium Bundle (£15)</option>
+
+</select>
+
+<textarea name="Card Text" placeholder="Text for the card"></textarea>
+
+<textarea name="Drawing Request" placeholder="Drawing request"></textarea>
+
+<textarea name="Delivery Address" placeholder="Delivery Address"></textarea>
+
+<button type="submit">Send Order Email</button>
+
+</form>
+
+<div id="paypal">
+
+<h3>Step 2: Complete Payment</h3>
+
+<p>After sending the order email, continue to payment.</p>
+
+<a class="btn" href="https://paypal.me/YOURPAYPAL">
+
+Continue to PayPal Checkout
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Ink and Fold Studio
+
+</footer>
+
+</body>
+
+</html>
